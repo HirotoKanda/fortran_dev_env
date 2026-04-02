@@ -1,0 +1,18 @@
+{
+  "editor.formatOnSave": true,
+  "editor.rulers": [
+    100
+  ],
+  "files.trimTrailingWhitespace": true,
+  "fortran.fortls.path": "/home/Hiroto/.local/bin/fortls",
+  "fortran.formatting.formatter": "fprettify",
+  "fortran.formatting.path": "/home/Hiroto/.local/bin",
+  "fortran.linter.compiler": "gfortran",
+  "fortran.linter.includePaths": [
+    "/usr/include/**",
+    "/usr/local/include/**",
+    "${workspaceFolder}/**"
+  ],
+  "fortran.provide.symbols": "fortls",
+  "terminal.integrated.defaultProfile.linux": "zsh"
+}

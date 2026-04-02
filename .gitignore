@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Fortran build artifacts
+*.mod
+*.smod
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+*.out
+
+# Compiler and linker byproducts
+*.gcno
+*.gcda
+*.gcov
+
+# VS Code local state
+.vscode/.ropeproject/
+
+# Neovim and editor temp files
+*.swp
+*.swo
+*~
+.netrwhist
+Session.vim

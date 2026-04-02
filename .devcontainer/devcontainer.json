@@ -1,0 +1,25 @@
+{
+  "name": "Fortran Ubuntu Dev",
+  "build": {
+    "context": "..",
+    "dockerfile": "../Dockerfile"
+  },
+  "remoteUser": "Hiroto",
+  "containerUser": "Hiroto",
+  "workspaceFolder": "/workspace",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspace,type=bind,consistency=cached",
+  "remoteEnv": {
+    "PATH": "/home/Hiroto/.local/bin:${containerEnv:PATH}"
+  },
+  "postCreateCommand": "bash .devcontainer/post-create.sh",
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "fortran-lang.linter-gfortran",
+        "ms-azuretools.vscode-docker",
+        "ms-vscode-remote.remote-containers",
+        "tamasfe.even-better-toml"
+      ]
+    }
+  }
+}
